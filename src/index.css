@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand healthcare palette: crisp white, light blue, and soft teal */
+  --color-clinic-teal-50: #f0fdfa;
+  --color-clinic-teal-100: #ccfbf1;
+  --color-clinic-teal-200: #99f6e4;
+  --color-clinic-teal-500: #14b8a6;
+  --color-clinic-teal-600: #0d9488;
+  --color-clinic-teal-700: #0f766e;
+
+  --color-clinic-blue-50: #f0f9ff;
+  --color-clinic-blue-100: #e0f2fe;
+  --color-clinic-blue-200: #bae6fd;
+  --color-clinic-blue-500: #0ea5e9;
+  --color-clinic-blue-600: #0284c7;
+  --color-clinic-blue-900: #0c4a6e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+.hero-mesh {
+  background-color: #f8fcff;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(186, 230, 253, 0.55) 0px, transparent 52%),
+    radial-gradient(at 100% 10%, rgba(153, 246, 228, 0.42) 0px, transparent 48%),
+    radial-gradient(at 60% 100%, rgba(224, 242, 254, 0.55) 0px, transparent 50%);
+}
+
+.soft-card-shadow {
+  box-shadow: 0 10px 30px -12px rgba(12, 74, 110, 0.08), 0 4px 12px -4px rgba(13, 148, 136, 0.05);
+}
+
+.soft-card-shadow-hover {
+  box-shadow: 0 22px 42px -14px rgba(12, 74, 110, 0.14), 0 8px 20px -8px rgba(13, 148, 136, 0.1);
+}
